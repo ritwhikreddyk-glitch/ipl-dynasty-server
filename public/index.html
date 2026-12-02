@@ -35,7 +35,18 @@ main{max-width:960px;margin:auto;padding:14px}.hero,.card{border:1px solid #304b
 .profile-stat small{display:block;color:#9db1c8;font-size:9px}
 .profile-stat b{font-size:11px;color:#fff}
 @media(max-width:520px){.arena{min-height:390px;padding:14px 7px 24px}.owner-ring{gap:5px}.owner-seat{padding:6px 2px;min-height:75px}.owner-seat b{font-size:8px}.owner-seat small{font-size:7px}.player-profile{grid-template-columns:60px 1fr}.player-silhouette{height:78px}}
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#101820">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
 
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/service-worker.js");
+  });
+}
+</script>
 </style></head><body>
 <header><div class="brand">🏏 IPL <span>DYNASTY</span></div><div class="tag">NO ADS • 300 PLAYER EDITION</div></header>
 <main>
